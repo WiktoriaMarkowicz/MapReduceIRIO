@@ -1,2 +1,2 @@
 # MapReduceIRIO
-Inżynieria rozproszonej chmury obliczeniowej, MIMUW
+Inżynieria rozproszonej infrastruktury obliczeniowej, MIMUW
