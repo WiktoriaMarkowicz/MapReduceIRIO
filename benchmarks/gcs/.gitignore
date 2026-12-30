@@ -1,0 +1,4 @@
+/gcs
+*.zip
+*.patch
+.env

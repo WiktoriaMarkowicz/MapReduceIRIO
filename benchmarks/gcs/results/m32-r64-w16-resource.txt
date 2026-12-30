@@ -1,0 +1,23 @@
+	Command being timed: "/home/nina/gcs -bucket irio-project-511415-gcs-benchmark -mode workload -scale medium -maps 32 -reducers 64 -workers 16 -prefix controlled-m32-r64-w16-1798582216 -repeats 1 -timeout 15m"
+	User time (seconds): 51.84
+	System time (seconds): 39.97
+	Percent of CPU this job got: 155%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:58.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 325600
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 297668
+	Voluntary context switches: 1748282
+	Involuntary context switches: 9439
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
